@@ -1,0 +1,6 @@
+{
+  "name": "Python Loop Simulator",
+  "description": "파이썬 반복문(For/While)의 동작을 가상 가속 VM 엔진을 통해 단계별로 시뮬레이션하고, 변수의 변화 과정을 실시간 메모리 상태 셀 및 이력 그래프와 터미널로 정교하게 시각화해 주는 프로그래밍 학습 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
